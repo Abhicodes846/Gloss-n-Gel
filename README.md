@@ -2,7 +2,9 @@
 
 A responsive storefront for hand-painted press-on nails from Ranchi, India.
 
-![Gloss n Gel storefront](storefront.png)
+This demo features four designs across bridal, chrome, floral and minimal styles.
+
+<img src="set-16.jpg" width="22%" alt="Nail design 16"> <img src="set-01.jpg" width="22%" alt="Nail design 1"> <img src="set-18.jpg" width="22%" alt="Nail design 18"> <img src="set-02.jpg" width="22%" alt="Nail design 2">
 
 ## Explore the demo
 
@@ -19,4 +21,3 @@ HTML, CSS and vanilla JavaScript handle the catalogue, product comparison and ba
 This public copy runs in demo mode. Live order processing, customer accounts, studio contact details and the private Google Sheets integration are excluded. Use sample data only.
 
 The bundled Netlify Identity client and GoTrue licensing information are in [Identity-LICENSE.txt](Identity-LICENSE.txt).
-
